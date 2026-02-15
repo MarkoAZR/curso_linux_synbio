@@ -1,0 +1,37 @@
+# Archivos temporales
+*.tmp
+*.temp
+*~
+.DS_Store
+
+# Archivos de editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Resultados de análisis (no versionamos outputs grandes)
+results/
+output/
+*.out
+
+# Archivos compilados o procesados
+*.pyc
+__pycache__/
+*.o
+
+# Carpetas personales de estudiantes (cada uno tiene su propia copia)
+mi_trabajo_clonacion/
+mi_proyecto_clonacion/
+*/mi_trabajo_*
+
+# Datos derivados (evita duplicar lo que se puede regenerar)
+*_cleaned.fasta
+*_temp.txt
+*_processed.*
+
+# Credenciales (MUY IMPORTANTE)
+.passwords
+*.pem
+.env
+.credentials
